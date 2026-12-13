@@ -1,0 +1,7 @@
+=== 开始 2026-12-13T02:12:21Z ===
+模式=full 重点省=jiangxi,guangdong
+               total        used        free      shared  buff/cache   available
+Mem:           15700        1032       13787          44        1203       14668
+Swap:           3071           0        3071
+python3: can't open file '/home/runner/work/xiaoxiaoxiaodeseyixia.github.io/xiaoxiaoxiaodeseyixia.github.io/pipelines/unicom_pipeline.py': [Errno 2] No such file or directory
+--- 管线结束 exit=2 2026-12-13T02:12:21Z ---
