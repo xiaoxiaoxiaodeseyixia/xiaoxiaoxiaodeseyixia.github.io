@@ -121,7 +121,10 @@ const CONFIG = {
     research: {
       title: '科研经历',
       items: [
-        '参与',
+        '参与中国移动：https://xiaoxiaoxiaodeseyixia.github.io/carrier-tariff-site/ ',
+           '中国联通：https://xiaoxiaoxiaodeseyixia.github.io/carrier-tariff-site/unicom/ ',
+           '中国电信：https://xiaoxiaoxiaodeseyixia.github.io/carrier-tariff-site/telecom/ ',
+           '中国广电：https://xiaoxiaoxiaodeseyixia.github.io/carrier-tariff-site/gb/',
         '参与',
         'xxxx 实验室奖'
       ]
