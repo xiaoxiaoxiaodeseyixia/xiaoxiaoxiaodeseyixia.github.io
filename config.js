@@ -125,7 +125,7 @@ const CONFIG = {
            '中国联通：https://xiaoxiaoxiaodeseyixia.github.io/carrier-tariff-site/unicom/ ',
            '中国电信：https://xiaoxiaoxiaodeseyixia.github.io/carrier-tariff-site/telecom/ ',
            '中国广电：https://xiaoxiaoxiaodeseyixia.github.io/carrier-tariff-site/gb/',
-        '<a href="https://xiaoxiaoxiaodeseyixia.github.io/carrier-tariff-site/">跳转到其他项目</a>',
+        '参与',
         'xxxx 实验室奖'
       ]
     },
