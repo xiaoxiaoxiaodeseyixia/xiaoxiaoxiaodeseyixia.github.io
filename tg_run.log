@@ -1,0 +1,9 @@
+=== 开始 2026-12-13T02:04:54Z ===
+模式=full 重点省=hebei
+--- 电信 ---
+python3: can't open file '/home/runner/work/xiaoxiaoxiaodeseyixia.github.io/xiaoxiaoxiaodeseyixia.github.io/pipelines/telecom_pipeline.py': [Errno 2] No such file or directory
+电信 exit=2
+--- 广电 ---
+python3: can't open file '/home/runner/work/xiaoxiaoxiaodeseyixia.github.io/xiaoxiaoxiaodeseyixia.github.io/pipelines/gb_pipeline.py': [Errno 2] No such file or directory
+广电 exit=2
+--- 结束 2026-12-13T02:04:54Z ---
